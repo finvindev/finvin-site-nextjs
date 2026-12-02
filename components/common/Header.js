@@ -9,7 +9,6 @@ const NAV_LINKS = [
   { label: "Services", href: "/services" },
   { label: "Investments", href: "/investments" },
   { label: "Events", href: "/events" },
-  { label: "Deals", href: "#" },
   { label: "Estate Deal", href: "https://estatedeal.in", external: true },
 ];
 

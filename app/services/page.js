@@ -36,7 +36,6 @@ const SERVICES = [
       {
         heading: "We manage the following functions under this group:",
         items: [
-          "NPA Portfolio Sale",
           "Debt Restructuring",
           "One-Time Settlement (OTS)",
           "IBC Advisory",

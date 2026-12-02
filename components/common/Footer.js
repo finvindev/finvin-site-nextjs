@@ -42,10 +42,6 @@ const COLUMNS = [
       { label: "Career", href: "/events#career" },
     ],
   },
-  {
-    title: "Deals",
-    links: [],
-  },
 ];
 
 const BRANCHES = [
@@ -110,7 +106,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <div className="grid grid-cols-2 lg:grid-cols-5 gap-x-6 gap-y-4 sm:gap-y-6">
+            <div className="grid grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-4 sm:gap-y-6">
               {COLUMNS.map((col) => (
                 <div key={col.title}>
                   <h3 className="text-white font-semibold text-[10px] mb-2">{col.title}</h3>
