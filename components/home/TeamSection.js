@@ -256,7 +256,7 @@ export default function TeamSection() {
             ref={foundersTabRef}
             type="button"
             onClick={() => handleTabClick("founders")}
-            className={`relative z-10 px-5 py-2 rounded-full text-xs font-semibold tracking-wide uppercase transition-colors duration-300 ${
+            className={`relative z-10 px-5 py-2 rounded-full text-xs font-semibold tracking-wide uppercase transition-colors duration-300 cursor-pointer ${
               tab === "founders"
                 ? "text-white"
                 : "text-[var(--muted)] hover:text-[var(--ink)]"
@@ -268,7 +268,7 @@ export default function TeamSection() {
             ref={leadershipTabRef}
             type="button"
             onClick={() => handleTabClick("leadership")}
-            className={`relative z-10 px-5 py-2 rounded-full text-xs font-semibold tracking-wide uppercase transition-colors duration-300 ${
+            className={`relative z-10 px-5 py-2 rounded-full text-xs font-semibold tracking-wide uppercase transition-colors duration-300 cursor-pointer ${
               tab === "leadership"
                 ? "text-white"
                 : "text-[var(--muted)] hover:text-[var(--ink)]"
