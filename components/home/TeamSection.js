@@ -8,7 +8,7 @@ import ImagePlaceholder from "../common/ImagePlaceholder";
 const FOUNDERS = [
   {
     name: "Mohit Agarwal",
-    role: "Founder & CEO",
+    role: "Founder",
     credentials: "CA · DISA · B.COM",
     bio: "Mohit Agarwal brings over a decade of experience in resolving stressed assets. He has founded both a Chartered Accountant firm and an Insolvency Professional firm, the latter being among the first 30 companies in India to receive the IPE licence from IBBI. He has resolved more than 50 billion stress debt either under SARFAESI or IBC. In addition, Mohit is the founder of Sampann Finance, which specialises in providing MSME retail loans in rural areas. Currently, he oversees all major service functions at FINVIN.",
     photo: "/images/team/mohit-agarwal-original.jpg",
@@ -63,14 +63,12 @@ const LEADERSHIP = [
   },
   {
     name: "Nikhil Agarwal",
-    role: "FCA, Insolvency Professional",
     bio: "A highly accomplished Chartered Accountant with over 5 years of experience in auditing, consulting, and financial due diligence. Nikhil has a proven track record of delivering exceptional results at top-tier accounting firms, including Ernst & Young. He has also successfully transitioned into entrepreneurship, establishing manufacturing units in Surat and Vapi.",
     photo: "/images/team/nikhil-agarwal.jpeg",
     linkedin: "https://www.linkedin.com/in/ca-nikhil-agarwal-a4794892/",
   },
   {
     name: "Milap Jain",
-    role: "FCA, Insolvency Professional",
     bio: "A financial expert with over 20 years of experience, he has worked across the finance industry, including NBFCs, stock broking, and asset and wealth management. His background includes 8 years as an independent Chartered Accountant and key roles at DBS Cholamandalam, Motilal Oswal, DSP Merrill Lynch, and KIFS Group. His expertise spans financial management, audits, regulatory compliance, budgeting, and business analysis.",
     photo: "/images/team/Milap.jpg",
     linkedin: "https://www.linkedin.com/in/milaap-jain-24598a1b/",
@@ -118,7 +116,9 @@ function TeamCard({ person }) {
             );
           })()}
         </h3>
-        <p className="text-sm font-bold text-[var(--brand)]">{person.role}</p>
+        {person.role && (
+          <p className="text-sm font-bold text-[var(--brand)]">{person.role}</p>
+        )}
         {person.credentials && (
           <p className="text-xs font-medium text-[var(--brand-2)]">{person.credentials}</p>
         )}
