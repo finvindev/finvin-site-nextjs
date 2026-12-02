@@ -9,16 +9,38 @@ export default function CareerSection() {
   const [submitted, setSubmitted] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState("");
+  const [phone, setPhone] = useState("");
+
+  const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+  const handlePhoneChange = (e) => {
+    setPhone(e.target.value.replace(/\D/g, "").slice(0, 10));
+  };
 
   const handleSubmit = async (e) => {
     e.preventDefault();
-    setSubmitting(true);
     setError("");
+
+    const formData = new FormData(e.target);
+    const email = formData.get("email")?.trim() || "";
+
+    if (phone.length !== 10) {
+      setError("Phone number must be exactly 10 digits.");
+      return;
+    }
+
+    if (!EMAIL_REGEX.test(email)) {
+      setError("Please enter a valid email address.");
+      return;
+    }
+
+    formData.set("phone", `+91${phone}`);
+    setSubmitting(true);
 
     try {
       const res = await fetch("/api/apply", {
         method: "POST",
-        body: new FormData(e.target),
+        body: formData,
       });
 
       if (!res.ok) {
@@ -80,14 +102,26 @@ export default function CareerSection() {
                 <label className="block text-xs font-semibold text-[var(--ink)] mb-1.5">
                   Phone Number
                 </label>
-                <input
-                  type="tel"
-                  name="phone"
-                  required
-                  placeholder="+91 00000 00000"
-                  className={FIELD_CLASS}
+                <div
+                  className="flex items-center rounded-xl bg-white border overflow-hidden focus-within:border-[var(--brand)] transition-colors"
                   style={{ borderColor: "var(--line)" }}
-                />
+                >
+                  <span className="px-3 py-3 text-sm text-[var(--ink)]/70 border-r shrink-0" style={{ borderColor: "var(--line)" }}>
+                    +91
+                  </span>
+                  <input
+                    type="tel"
+                    inputMode="numeric"
+                    required
+                    pattern="\d{10}"
+                    title="Phone number must be exactly 10 digits."
+                    maxLength={10}
+                    value={phone}
+                    onChange={handlePhoneChange}
+                    placeholder="00000 00000"
+                    className="w-full px-3 py-3 text-sm text-[var(--ink)] outline-none placeholder:text-[var(--muted)]"
+                  />
+                </div>
               </div>
               <div>
                 <label className="block text-xs font-semibold text-[var(--ink)] mb-1.5">

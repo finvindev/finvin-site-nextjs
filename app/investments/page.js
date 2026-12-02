@@ -29,9 +29,9 @@ const INVESTMENTS = [
     subheading: "Retail Portfolios",
     tagline: "Structured. Secure. Scalable.",
     description:
-      "We invest in S.R., backed by a Secured Retail Portfolio. NCDs are backed by structured trades between NBFCs and ARCS",
+      "We invest in Security Receipts, backed by a Secured Retail Portfolio. NCDs are backed by structured trades between NBFCs and ARCS",
     statValue: "₹45 Cr+",
-    statCaption: "Gross Employment • FY25–26",
+    statCaption: "Gross Investment • FY25–26",
     image: "/images/investments/investment-1.jpg",
     imageAlt: "Retail portfolio — residential apartment complex",
   },
@@ -45,7 +45,7 @@ const INVESTMENTS = [
     description:
       "We invest in debt backed by wholesale assets, alongside ARCs, where we have sector-level expertise. We focus on opportunities with a clear, actionable resolution strategy.",
     statValue: "₹33 Cr+",
-    statCaption: "Gross Employment • FY25–26",
+    statCaption: "Gross Investment • FY25–26",
     image: "/images/investments/investment-2.jpg",
     imageAlt: "Wholesale debt — industrial warehouse facility",
   },

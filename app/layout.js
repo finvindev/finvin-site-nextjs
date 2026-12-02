@@ -3,6 +3,7 @@ import "./globals.css";
 import Header from "../components/common/Header";
 import Footer from "../components/common/Footer";
 import WhatsAppButton from "../components/common/WhatsAppButton";
+import InstagramButton from "../components/common/InstagramButton";
 import { ConsultationModalProvider } from "../components/common/ConsultationModalContext";
 import ConsultationModal from "../components/common/ConsultationModal";
 import { site } from "@/content/site";
@@ -99,6 +100,7 @@ export default function RootLayout({ children }) {
           <div className="flex-1 w-full">{children}</div>
           <Footer />
           <WhatsAppButton />
+          <InstagramButton />
           <ConsultationModal />
         </ConsultationModalProvider>
       </body>
