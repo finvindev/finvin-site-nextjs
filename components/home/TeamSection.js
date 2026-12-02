@@ -11,7 +11,7 @@ const FOUNDERS = [
     role: "Founder",
     credentials: "CA · DISA · B.COM",
     bio: "Mohit Agarwal brings over a decade of experience in resolving stressed assets. He has founded both a Chartered Accountant firm and an Insolvency Professional firm, the latter being among the first 30 companies in India to receive the IPE licence from IBBI. He has resolved more than 50 billion stress debt either under SARFAESI or IBC. In addition, Mohit is the founder of Sampann Finance, which specialises in providing MSME retail loans in rural areas. Currently, he oversees all major service functions at FINVIN.",
-    photo: "/images/team/mohit-agarwal-original.jpg",
+    photo: "/images/team/mohit-agarwal.jpg",
     linkedin: "https://www.linkedin.com/in/mohit-agarwal-4a5b22a0/",
   },
   {

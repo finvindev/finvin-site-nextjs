@@ -67,9 +67,9 @@ export const defaultMilestones = [
     icon: Target,
     x: 66,
     y: 50,
-    cardGap: 14,
+    cardGap: 18,
     cardWidth: 185,
-    connectorHeight: 41,
+    connectorHeight: 45,
   },
   {
     year: "2025 – 26",
@@ -78,9 +78,9 @@ export const defaultMilestones = [
     icon: Mountain,
     x: 78,
     y: 38,
-    cardGap: 10,
+    cardGap: 18,
     cardWidth: 195,
-    connectorHeight: 37,
+    connectorHeight: 45,
   },
 ];
 

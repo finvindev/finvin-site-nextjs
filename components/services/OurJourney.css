@@ -132,16 +132,15 @@
   line-height: 1.12;
 }
 
-/* Description card and the dashed connector are hidden until hover/focus
-   — hovering "builds" the connector dash-by-dash while the card rises up
-   next to the always-visible year/title. */
+/* Description card and the dashed connector are always visible, in their
+   "built" state — no hover/focus interaction required. */
 .journey__card {
   position: absolute;
   left: 0;
-  bottom: calc(50px + var(--card-gap));
+  bottom: calc(74px + var(--connector-height) + var(--card-gap));
   width: var(--card-width);
-  opacity: 0;
-  transform: translate(-50%, calc(-100% + 36px)) scale(0.96);
+  opacity: 1;
+  transform: translateX(-50%) scale(1);
   transform-origin: center bottom;
   text-align: center;
   transition: transform 700ms cubic-bezier(0.16, 1, 0.3, 1), opacity 500ms ease, filter 300ms ease;
@@ -156,9 +155,9 @@
 .journey__connector {
   position: absolute;
   left: 0;
-  bottom: 23px;
-  height: 0;
-  border-left: 2.5px dashed #0864ff;
+  bottom: 74px;
+  height: var(--connector-height);
+  border-left: 2.5px dashed #0878f9;
   filter: drop-shadow(0 0 4px rgba(8, 100, 255, 0.65));
   transform-origin: bottom center;
   transition: height 900ms steps(9, end), border-color 300ms ease;
@@ -176,24 +175,9 @@
   border-radius: 50%;
   background: rgba(255,255,255,.96);
   color: #075de2;
-  box-shadow: 0 0 0 5px rgba(255,255,255,.15);
-  transform: translate(-50%, -50%) scale(1);
-  transition: transform 300ms cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 300ms ease;
-}
-.journey__milestone:hover .journey__card,
-.journey__milestone:focus-within .journey__card {
-  opacity: 1;
-  transform: translate(-50%, -100%) scale(1);
-}
-.journey__milestone:hover .journey__connector,
-.journey__milestone:focus-within .journey__connector {
-  height: var(--connector-height);
-  border-color: #0878f9;
-}
-.journey__milestone:hover .journey__icon,
-.journey__milestone:focus-within .journey__icon {
-  transform: translate(-50%, -50%) scale(1.1);
   box-shadow: 0 0 0 6px rgba(255,255,255,.4), 0 0 24px rgba(0,126,255,.5);
+  transform: translate(-50%, -50%) scale(1.1);
+  transition: transform 300ms cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 300ms ease;
 }
 .journey__mobile { display: none; }
 
