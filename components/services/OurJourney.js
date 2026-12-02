@@ -28,7 +28,7 @@ export const defaultMilestones = [
     year: "2021 – 22",
     title: "Capability",
     description:
-      "Building credibility through strategic partnerships and strong transaction execution.",
+      "We received our Insolvency Professional Entity licence, giving us a formal role in the insolvency process.",
     icon: ChartNoAxesCombined,
     x: 30,
     y: 79,
@@ -40,7 +40,7 @@ export const defaultMilestones = [
     year: "2022 – 23",
     title: "Expansion",
     description:
-      "Expanding our reach and service offerings to address a wider range of asset classes and opportunities.",
+      "We entered portfolio sales, moving from advising on stressed assets to closing transactions on them.",
     icon: Building2,
     x: 42,
     y: 68,
@@ -52,7 +52,7 @@ export const defaultMilestones = [
     year: "2023 – 24",
     title: "Scale",
     description:
-      "Strengthening our operational capabilities and expanding our presence across regions.",
+      "We launched EstateDeal.in, a digital platform that opens bank auction properties to a wider set of buyers.",
     icon: Users,
     x: 54,
     y: 59,
@@ -63,7 +63,8 @@ export const defaultMilestones = [
   {
     year: "2024 – 25",
     title: "Impact",
-    description: "Growing impact across IBC, Advisory, Portfolio Sale and Retail NPA.",
+    description:
+      "We entered retail recovery, extending our reach from large accounts to individual borrowers.",
     icon: Target,
     x: 66,
     y: 50,
@@ -74,7 +75,8 @@ export const defaultMilestones = [
   {
     year: "2025 – 26",
     title: "Leadership",
-    description: "A stronger, integrated platform across Advisory, IBC and Distressed Assets.",
+    description:
+      "We began investing in distressed assets directly, alongside investors, ARCs and financial institutions.",
     icon: Mountain,
     x: 78,
     y: 38,
