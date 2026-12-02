@@ -116,9 +116,7 @@ function TeamCard({ person }) {
             );
           })()}
         </h3>
-        {person.role && (
-          <p className="text-sm font-bold text-[var(--brand)]">{person.role}</p>
-        )}
+        <p className="text-sm font-bold text-[var(--brand)]">{person.role || " "}</p>
         {person.credentials && (
           <p className="text-xs font-medium text-[var(--brand-2)]">{person.credentials}</p>
         )}
