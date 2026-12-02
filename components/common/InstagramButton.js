@@ -6,7 +6,7 @@ export default function InstagramButton() {
       href="https://www.instagram.com/_finvin_?obrf=MTQzNXAxczByZjB1ag=="
       target="_blank"
       rel="noopener noreferrer"
-      className="group fixed bottom-24 right-6 z-50 flex items-center rounded-full bg-white shadow-[0_10px_30px_rgba(14,26,58,0.18)] p-1.5"
+      className="group fixed bottom-6 right-6 z-50 flex items-center rounded-full bg-white shadow-[0_10px_30px_rgba(14,26,58,0.18)] p-1.5"
     >
       <span className="max-w-0 overflow-hidden whitespace-nowrap text-xs font-medium text-[var(--ink)] opacity-0 transition-all duration-300 ease-out group-hover:max-w-[200px] group-hover:opacity-100 group-hover:ml-3">
         Follow us on Instagram
