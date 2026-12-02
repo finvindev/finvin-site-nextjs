@@ -119,7 +119,7 @@
   margin: 2px 0 0;
   color: #06256b;
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 15px;
+  font-size: 19px;
   font-weight: 600;
   line-height: 1.12;
 }
@@ -137,7 +137,7 @@
 .journey__card {
   position: absolute;
   left: 0;
-  bottom: calc(74px + var(--connector-height) + var(--card-gap));
+  bottom: calc(82px + var(--connector-height) + var(--card-gap));
   width: var(--card-width);
   opacity: 1;
   transform: translateX(-50%) scale(1);
@@ -149,13 +149,13 @@
   margin: 0;
   color: #1f3a66;
   font-size: 13px;
-  font-weight: 700;
+  font-weight: 900;
   line-height: 1.4;
 }
 .journey__connector {
   position: absolute;
   left: 0;
-  bottom: 74px;
+  bottom: 82px;
   height: var(--connector-height);
   border-left: 2.5px dashed #0878f9;
   filter: drop-shadow(0 0 4px rgba(8, 100, 255, 0.65));
@@ -184,7 +184,7 @@
 @media (max-width: 1100px) {
   .journey__heading { max-width: 76%; }
   .journey__card { width: min(var(--card-width), 155px); }
-  .journey__year-anchor h3 { font-size: 13px; }
+  .journey__year-anchor h3 { font-size: 17px; }
   .journey__card p { font-size: 11px; }
   .journey__year { font-size: 11px; }
   .journey__icon { width: 46px; height: 46px; }
