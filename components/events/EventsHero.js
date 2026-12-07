@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import Image from "next/image";
 
 const PHOTOS = [
   { src: "/images/events/hero-photos/1.png", fan: -16 },
@@ -116,11 +117,14 @@ function EventsHeroDesktop() {
                       : "0 18px 40px rgba(14,26,58,0.22)",
                   }}
                 >
-                  <img
+                  <Image
                     src={photo.src}
                     alt=""
-                    className="w-full h-full object-cover"
+                    fill
+                    sizes="215px"
+                    className="object-cover"
                     draggable={false}
+                    priority={index === 0}
                   />
                 </div>
               );
@@ -187,11 +191,14 @@ function EventsHeroMobile() {
                 zIndex: 10 + index,
               }}
             >
-              <img
+              <Image
                 src={photo.src}
                 alt=""
-                className="w-full h-full object-cover sm:hidden"
+                fill
+                sizes="118px"
+                className="object-cover sm:hidden"
                 draggable={false}
+                priority={index === 0}
               />
             </div>
           ))}
@@ -206,11 +213,14 @@ function EventsHeroMobile() {
                 zIndex: 10 + index,
               }}
             >
-              <img
+              <Image
                 src={photo.src}
                 alt=""
-                className="w-full h-full object-cover"
+                fill
+                sizes="160px"
+                className="object-cover"
                 draggable={false}
+                priority={index === 0}
               />
             </div>
           ))}
