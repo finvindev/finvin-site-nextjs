@@ -34,7 +34,7 @@ const FOUNDERS = [
 
 const LEADERSHIP = [
   {
-    name: "Ram Singh Sethia",
+    name: "Ram Singh Setia",
     role: "FCA, Insolvency Professional",
     bio: "Ram Singh Setia, worked in Bank of Baroda for 32 years at various positions including Branch Head, Regional Head, Overseas subsidiary head, Head of Credit Monitoring, Head of International Operations and retired as Executive Director. He also worked in ECL Finance (Edelweiss Group) for 4 years and retired as Senior Vice President. He has acted as a Resolution Professional in two CIRP Cases and successfully resolved one of them. Currently he is handling one CIRP Assignment and one Liquidation Assignment.",
     photo: "/images/team/R-S-Setia.jpeg",
