@@ -58,7 +58,7 @@ const LEADERSHIP = [
     name: "Pankaj Bhattad",
     role: "FCA, Insolvency Professional",
     bio: "Partner at M/s Bhattad and Company. He has earned an LLB and completed certificate courses on 'Concurrent Audits of Banks,' 'Forensic Accounting & Fraud Prevention,' and 'Goods and Services Tax (GST)' conducted by ICAI. In addition, he has earned CISA certification (ISACA, USA) and DISA (ICAI). He is proficient in preparing project reports and managing project financing.",
-    photo: "/images/team/Pankaj.png",
+    photo: "/images/team/pankaj-bhattad.jpg",
     linkedin: "https://www.linkedin.com/in/ca-ip-pankaj-bhattad-03156067/",
   },
   {
