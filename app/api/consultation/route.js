@@ -1,8 +1,34 @@
 import nodemailer from "nodemailer";
+import { isRateLimited, getClientIp } from "../../../lib/rateLimit";
+import { verifyTurnstileToken } from "../../../lib/turnstile";
 
 export async function POST(request) {
   try {
     const formData = await request.formData();
+
+    // Honeypot: real users never fill this hidden field; bots that
+    // auto-fill every input do. Pretend to succeed without sending anything.
+    if (formData.get("website")?.toString().trim()) {
+      return Response.json({ ok: true });
+    }
+
+    const clientIp = getClientIp(request);
+
+    if (isRateLimited(clientIp)) {
+      return Response.json(
+        { error: "Too many requests. Please try again later." },
+        { status: 429 }
+      );
+    }
+
+    const turnstileToken = formData.get("cf-turnstile-response")?.toString();
+    const isHuman = await verifyTurnstileToken(turnstileToken, clientIp);
+    if (!isHuman) {
+      return Response.json(
+        { error: "Verification failed. Please try again." },
+        { status: 400 }
+      );
+    }
 
     const fullName = formData.get("fullName")?.toString().trim();
     const phone = formData.get("phone")?.toString().trim();
