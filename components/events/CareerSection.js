@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import TurnstileWidget from "../common/TurnstileWidget";
 
 const FIELD_CLASS =
   "w-full rounded-xl bg-white px-4 py-3 text-sm text-[var(--ink)] border outline-none focus:border-[var(--brand)] transition-colors placeholder:text-[var(--muted)]";
@@ -83,6 +84,15 @@ export default function CareerSection() {
             onSubmit={handleSubmit}
             className="flex flex-col gap-4 text-left"
           >
+            <input
+              type="text"
+              name="website"
+              tabIndex={-1}
+              autoComplete="off"
+              aria-hidden="true"
+              className="absolute left-[-9999px] top-auto h-0 w-0 overflow-hidden"
+            />
+
             <div>
               <label className="block text-xs font-semibold text-[var(--ink)] mb-1.5">
                 Full Name
@@ -177,6 +187,10 @@ export default function CareerSection() {
                 className={`${FIELD_CLASS} file:mr-3 file:rounded-full file:border-0 file:bg-[var(--brand)] file:text-white file:text-xs file:font-semibold file:px-4 file:py-2 file:cursor-pointer cursor-pointer`}
                 style={{ borderColor: "var(--line)" }}
               />
+            </div>
+
+            <div className="self-center">
+              <TurnstileWidget />
             </div>
 
             {error && (

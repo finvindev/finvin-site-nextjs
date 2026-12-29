@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { useConsultationModal } from "./ConsultationModalContext";
+import TurnstileWidget from "./TurnstileWidget";
 
 const FIELD_CLASS =
   "w-full rounded-xl bg-white px-4 py-3 text-sm text-[var(--ink)] border outline-none focus:border-[var(--brand)] transition-colors placeholder:text-[var(--muted)]";
@@ -112,6 +113,15 @@ export default function ConsultationModal() {
             </p>
 
             <form onSubmit={handleSubmit} className="flex flex-col gap-4 text-left">
+              <input
+                type="text"
+                name="website"
+                tabIndex={-1}
+                autoComplete="off"
+                aria-hidden="true"
+                className="absolute left-[-9999px] top-auto h-0 w-0 overflow-hidden"
+              />
+
               <div>
                 <label className="block text-[14px] font-semibold text-[var(--ink)] mb-1.5">
                   Full Name
@@ -192,6 +202,10 @@ export default function ConsultationModal() {
                   className={`${FIELD_CLASS} resize-none`}
                   style={{ borderColor: "var(--line)" }}
                 />
+              </div>
+
+              <div className="self-center">
+                <TurnstileWidget />
               </div>
 
               {error && <p className="text-sm text-red-600 text-center">{error}</p>}
