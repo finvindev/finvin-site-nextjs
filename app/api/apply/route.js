@@ -44,6 +44,29 @@ export async function POST(request) {
       );
     }
 
+    const MAX_FILE_SIZE = 5 * 1024 * 1024; // 5MB
+    const ALLOWED_TYPES = new Set([
+      "application/pdf",
+      "application/msword",
+      "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    ]);
+
+    for (const file of [resume, coverLetter]) {
+      if (!file || file.size === 0) continue;
+      if (file.size > MAX_FILE_SIZE) {
+        return Response.json(
+          { error: "Files must be 5MB or smaller." },
+          { status: 400 }
+        );
+      }
+      if (!ALLOWED_TYPES.has(file.type)) {
+        return Response.json(
+          { error: "Only PDF or Word documents are allowed." },
+          { status: 400 }
+        );
+      }
+    }
+
     const attachments = [];
     const resumeBuffer = Buffer.from(await resume.arrayBuffer());
     attachments.push({ filename: resume.name, content: resumeBuffer });
